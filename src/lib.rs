@@ -54,7 +54,7 @@ pub(crate) use volumes::*;
 
 pub const PROGRAM: &str = "bootc-anywhere";
 
-pub const REPO_FILE: &str = "repo.kdl";
+pub const REPO_FILE: &str = "buildc.kdl";
 
 pub const BUILD_MANIFEST: &str = "/usr/share/buildc/manifest.json";
 
