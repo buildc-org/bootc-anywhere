@@ -119,7 +119,7 @@ Notes:
   the source and is the more specific answer. For installing, the payload is the
   artifact: it is already built, and rebuilding it to reach the same bytes is the
   slowest possible way to be less certain.
-- It refuses a root that holds a `repo.kdl` and nothing built, naming
+- It refuses a root that holds a `buildc.kdl` and nothing built, naming
   `buildc build`, and refuses a root that holds neither, naming both files. Both
   refusals come before any question, so no user is asked for a disk to erase on
   a root that cannot install.

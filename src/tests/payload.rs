@@ -12,7 +12,7 @@ fn a_payload_wins_over_the_repository_that_would_have_to_be_built() {
         Ok(Found::Nothing(_))
     ));
 
-    std::fs::write(root.join(crate::REPO_FILE), "repo {\n}\n").expect("a repo.kdl");
+    std::fs::write(root.join(crate::REPO_FILE), "repo {\n}\n").expect("a buildc.kdl");
     assert!(matches!(classify_with(&root, no_chain), Ok(Found::Repo(_))));
 
     std::fs::write(root.join(RECIPE), EMITTED).expect("a recipe");
